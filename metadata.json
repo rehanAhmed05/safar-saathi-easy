@@ -1,0 +1,6 @@
+{
+  "name": "Safar Saathi",
+  "description": "Karachi commuter route planner, time and fare comparison, live delay and crowd reporting, Urdu/Roman Urdu Gemini route assistant, transit management console, and downloadable Python system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,626 @@
+{
+  "areas": [
+    {
+      "id": "saddar",
+      "name": "Saddar",
+      "urdu": "صدر",
+      "zone": "South",
+      "lat": 24.8607,
+      "lng": 67.0289
+    },
+    {
+      "id": "tower",
+      "name": "Tower",
+      "urdu": "ٹاور",
+      "zone": "South",
+      "lat": 24.8498,
+      "lng": 66.9992
+    },
+    {
+      "id": "clifton",
+      "name": "Clifton",
+      "urdu": "کلفٹن",
+      "zone": "South",
+      "lat": 24.8138,
+      "lng": 67.0299
+    },
+    {
+      "id": "dha",
+      "name": "DHA Phase 2",
+      "urdu": "ڈی ایچ اے",
+      "zone": "South",
+      "lat": 24.8286,
+      "lng": 67.0603
+    },
+    {
+      "id": "boat_basin",
+      "name": "Boat Basin",
+      "urdu": "بوٹ بیسن",
+      "zone": "South",
+      "lat": 24.8261,
+      "lng": 67.0258
+    },
+    {
+      "id": "iic",
+      "name": "I.I. Chundrigar Rd",
+      "urdu": "آئی آئی چندریگر روڈ",
+      "zone": "South",
+      "lat": 24.8494,
+      "lng": 67.0091
+    },
+    {
+      "id": "numaish",
+      "name": "Numaish",
+      "urdu": "نمائش",
+      "zone": "East",
+      "lat": 24.8777,
+      "lng": 67.0379
+    },
+    {
+      "id": "pechs",
+      "name": "PECHS / Nursery",
+      "urdu": "پی ای سی ایچ ایس / نرسری",
+      "zone": "East",
+      "lat": 24.8655,
+      "lng": 67.0609
+    },
+    {
+      "id": "tariq_road",
+      "name": "Tariq Road",
+      "urdu": "طارق روڈ",
+      "zone": "East",
+      "lat": 24.8712,
+      "lng": 67.0574
+    },
+    {
+      "id": "bahadurabad",
+      "name": "Bahadurabad",
+      "urdu": "بہادرآباد",
+      "zone": "East",
+      "lat": 24.8828,
+      "lng": 67.0684
+    },
+    {
+      "id": "karsaz",
+      "name": "Karsaz",
+      "urdu": "کارساز",
+      "zone": "East",
+      "lat": 24.8806,
+      "lng": 67.0875
+    },
+    {
+      "id": "gulshan",
+      "name": "Gulshan-e-Iqbal",
+      "urdu": "گلشنِ اقبال",
+      "zone": "East",
+      "lat": 24.918,
+      "lng": 67.0971
+    },
+    {
+      "id": "jauhar",
+      "name": "Gulistan-e-Jauhar",
+      "urdu": "گلستانِ جوہر",
+      "zone": "East",
+      "lat": 24.9142,
+      "lng": 67.1292
+    },
+    {
+      "id": "university",
+      "name": "Karachi University",
+      "urdu": "جامعہ کراچی",
+      "zone": "East",
+      "lat": 24.9403,
+      "lng": 67.1205
+    },
+    {
+      "id": "expo",
+      "name": "Expo Centre",
+      "urdu": "ایکسپو سینٹر",
+      "zone": "East",
+      "lat": 24.9016,
+      "lng": 67.0755
+    },
+    {
+      "id": "nazimabad",
+      "name": "Nazimabad",
+      "urdu": "ناظم آباد",
+      "zone": "Central",
+      "lat": 24.9167,
+      "lng": 67.0332
+    },
+    {
+      "id": "north_nazimabad",
+      "name": "North Nazimabad",
+      "urdu": "نارتھ ناظم آباد",
+      "zone": "Central",
+      "lat": 24.9372,
+      "lng": 67.0423
+    },
+    {
+      "id": "ayesha_manzil",
+      "name": "Ayesha Manzil",
+      "urdu": "عائشہ منزل",
+      "zone": "Central",
+      "lat": 24.9301,
+      "lng": 67.0638
+    },
+    {
+      "id": "sohrab_goth",
+      "name": "Sohrab Goth",
+      "urdu": "سہراب گوٹھ",
+      "zone": "Central",
+      "lat": 24.9457,
+      "lng": 67.0871
+    },
+    {
+      "id": "surjani",
+      "name": "Surjani Town",
+      "urdu": "سرجانی ٹاؤن",
+      "zone": "West",
+      "lat": 25.0258,
+      "lng": 67.0685
+    },
+    {
+      "id": "orangi",
+      "name": "Orangi Town",
+      "urdu": "اورنگی ٹاؤن",
+      "zone": "West",
+      "lat": 24.9472,
+      "lng": 66.9885
+    },
+    {
+      "id": "korangi",
+      "name": "Korangi Crossing",
+      "urdu": "کورنگی کراسنگ",
+      "zone": "Korangi",
+      "lat": 24.8329,
+      "lng": 67.1213
+    },
+    {
+      "id": "malir",
+      "name": "Malir Halt",
+      "urdu": "ملیر ہالٹ",
+      "zone": "Malir",
+      "lat": 24.8888,
+      "lng": 67.1869
+    },
+    {
+      "id": "airport",
+      "name": "Jinnah Airport",
+      "urdu": "جناح ایئرپورٹ",
+      "zone": "Malir",
+      "lat": 24.9065,
+      "lng": 67.1608
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-r1",
+      "code": "PBS R-1",
+      "name": "Model Colony to Tower",
+      "serviceType": "Peoples Bus",
+      "stops": [
+        "Malir Halt",
+        "Jinnah Airport",
+        "Karsaz",
+        "PECHS / Nursery",
+        "Saddar",
+        "I.I. Chundrigar Rd",
+        "Tower"
+      ],
+      "baseFarePkr": 50,
+      "maxFarePkr": 100,
+      "avgSpeedKmh": 21,
+      "frequencyMin": 12,
+      "operatingHours": "07:00 – 22:00",
+      "status": "active",
+      "crowdBaseline": "moderate",
+      "notes": "Air-conditioned red bus running along Shahrah-e-Faisal."
+    },
+    {
+      "id": "rt-r2",
+      "code": "PBS R-2",
+      "name": "North Karachi to Landhi / Korangi",
+      "serviceType": "Peoples Bus",
+      "stops": [
+        "Sohrab Goth",
+        "Ayesha Manzil",
+        "Gulshan-e-Iqbal",
+        "Gulistan-e-Jauhar",
+        "Malir Halt",
+        "Korangi Crossing"
+      ],
+      "baseFarePkr": 50,
+      "maxFarePkr": 100,
+      "avgSpeedKmh": 20,
+      "frequencyMin": 15,
+      "operatingHours": "07:00 – 21:30",
+      "status": "active",
+      "crowdBaseline": "high",
+      "notes": "Connects Central and East hubs directly with Korangi industrial belt."
+    },
+    {
+      "id": "rt-r3",
+      "code": "PBS R-3",
+      "name": "Power House to Korangi via Expo",
+      "serviceType": "Peoples Bus",
+      "stops": [
+        "North Nazimabad",
+        "Ayesha Manzil",
+        "Gulshan-e-Iqbal",
+        "Expo Centre",
+        "PECHS / Nursery",
+        "Korangi Crossing"
+      ],
+      "baseFarePkr": 50,
+      "maxFarePkr": 100,
+      "avgSpeedKmh": 22,
+      "frequencyMin": 14,
+      "operatingHours": "07:00 – 22:00",
+      "status": "active",
+      "crowdBaseline": "moderate",
+      "notes": "Popular student and office corridor past Expo Centre and Nursery."
+    },
+    {
+      "id": "rt-r4",
+      "code": "PBS R-4",
+      "name": "Surjani to Tower via Numaish",
+      "serviceType": "Peoples Bus",
+      "stops": [
+        "Surjani Town",
+        "North Nazimabad",
+        "Nazimabad",
+        "Numaish",
+        "Saddar",
+        "Tower"
+      ],
+      "baseFarePkr": 50,
+      "maxFarePkr": 100,
+      "avgSpeedKmh": 21,
+      "frequencyMin": 10,
+      "operatingHours": "06:30 – 22:30",
+      "status": "delayed",
+      "crowdBaseline": "high",
+      "notes": "High-demand north-to-south artery into Saddar and Tower."
+    },
+    {
+      "id": "rt-r9",
+      "code": "PBS R-9",
+      "name": "Gulshan to Clifton / DHA",
+      "serviceType": "Peoples Bus",
+      "stops": [
+        "Gulistan-e-Jauhar",
+        "Gulshan-e-Iqbal",
+        "Tariq Road",
+        "PECHS / Nursery",
+        "DHA Phase 2",
+        "Clifton",
+        "Boat Basin"
+      ],
+      "baseFarePkr": 50,
+      "maxFarePkr": 100,
+      "avgSpeedKmh": 20,
+      "frequencyMin": 16,
+      "operatingHours": "07:30 – 22:00",
+      "status": "active",
+      "crowdBaseline": "moderate",
+      "notes": "Direct AC option connecting Gulshan and Tariq Road to Clifton."
+    },
+    {
+      "id": "rt-r10",
+      "code": "PBS R-10",
+      "name": "Numaish to Sea View / Clifton",
+      "serviceType": "Peoples Bus",
+      "stops": [
+        "Numaish",
+        "Saddar",
+        "DHA Phase 2",
+        "Boat Basin",
+        "Clifton"
+      ],
+      "baseFarePkr": 50,
+      "maxFarePkr": 80,
+      "avgSpeedKmh": 19,
+      "frequencyMin": 15,
+      "operatingHours": "07:30 – 22:00",
+      "status": "active",
+      "crowdBaseline": "low",
+      "notes": "Shortest AC loop linking Saddar markets to Clifton and Boat Basin."
+    },
+    {
+      "id": "rt-green",
+      "code": "Green Line",
+      "name": "Surjani to Numaish BRT Corridor",
+      "serviceType": "Green Line BRT",
+      "stops": [
+        "Surjani Town",
+        "North Nazimabad",
+        "Nazimabad",
+        "Numaish"
+      ],
+      "baseFarePkr": 15,
+      "maxFarePkr": 55,
+      "avgSpeedKmh": 31,
+      "frequencyMin": 6,
+      "operatingHours": "06:30 – 22:00",
+      "status": "active",
+      "crowdBaseline": "moderate",
+      "notes": "Dedicated signal-free elevated BRT track — fastest north-south ride."
+    },
+    {
+      "id": "rt-orange",
+      "code": "Orange Line",
+      "name": "Orangi to North Nazimabad BRT",
+      "serviceType": "Orange Line BRT",
+      "stops": [
+        "Orangi Town",
+        "Nazimabad",
+        "North Nazimabad"
+      ],
+      "baseFarePkr": 20,
+      "maxFarePkr": 40,
+      "avgSpeedKmh": 29,
+      "frequencyMin": 8,
+      "operatingHours": "06:30 – 21:30",
+      "status": "active",
+      "crowdBaseline": "low",
+      "notes": "Dedicated feeder BRT connecting seamlessly with Green Line."
+    },
+    {
+      "id": "rt-pink",
+      "code": "Pink R-1",
+      "name": "Women-Only Model Colony to Tower",
+      "serviceType": "Pink Bus",
+      "stops": [
+        "Malir Halt",
+        "Jinnah Airport",
+        "Karsaz",
+        "Bahadurabad",
+        "PECHS / Nursery",
+        "Saddar",
+        "Tower"
+      ],
+      "baseFarePkr": 50,
+      "maxFarePkr": 100,
+      "avgSpeedKmh": 21,
+      "frequencyMin": 22,
+      "operatingHours": "07:30 – 20:00",
+      "status": "active",
+      "crowdBaseline": "low",
+      "notes": "Dedicated women-only AC bus with female conductors."
+    },
+    {
+      "id": "rt-w11",
+      "code": "W-11",
+      "name": "Sohrab Goth to Tower / Clifton",
+      "serviceType": "Minibus / Coach",
+      "stops": [
+        "Sohrab Goth",
+        "Ayesha Manzil",
+        "Nazimabad",
+        "Numaish",
+        "Saddar",
+        "I.I. Chundrigar Rd",
+        "Tower",
+        "Boat Basin"
+      ],
+      "baseFarePkr": 30,
+      "maxFarePkr": 70,
+      "avgSpeedKmh": 16,
+      "frequencyMin": 5,
+      "operatingHours": "06:00 – 23:00",
+      "status": "active",
+      "crowdBaseline": "high",
+      "notes": "Frequent traditional minibus; budget-friendly but often crowded at peak hours."
+    },
+    {
+      "id": "rt-uni",
+      "code": "PBS R-8",
+      "name": "Karachi University to Saddar Express",
+      "serviceType": "Peoples Bus",
+      "stops": [
+        "Karachi University",
+        "Gulistan-e-Jauhar",
+        "Gulshan-e-Iqbal",
+        "Expo Centre",
+        "Bahadurabad",
+        "Tariq Road",
+        "Saddar"
+      ],
+      "baseFarePkr": 50,
+      "maxFarePkr": 90,
+      "avgSpeedKmh": 22,
+      "frequencyMin": 12,
+      "operatingHours": "07:00 – 21:30",
+      "status": "active",
+      "crowdBaseline": "high",
+      "notes": "Main University Road student corridor linking KU to Saddar."
+    },
+    {
+      "id": "rt-f11",
+      "code": "D-7 Coach",
+      "name": "Orangi to Korangi via Saddar",
+      "serviceType": "Minibus / Coach",
+      "stops": [
+        "Orangi Town",
+        "Nazimabad",
+        "Numaish",
+        "Saddar",
+        "PECHS / Nursery",
+        "Korangi Crossing"
+      ],
+      "baseFarePkr": 30,
+      "maxFarePkr": 80,
+      "avgSpeedKmh": 15,
+      "frequencyMin": 9,
+      "operatingHours": "06:00 – 22:00",
+      "status": "delayed",
+      "crowdBaseline": "high",
+      "notes": "Cross-city budget coach; expect peak traffic around Numaish and Empress Market."
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-101",
+      "routeId": "rt-r4",
+      "routeCode": "PBS R-4",
+      "routeName": "Surjani to Tower via Numaish",
+      "busNumber": "PBS-412",
+      "area": "Nazimabad",
+      "type": "delay",
+      "severity": "high",
+      "delayMinutes": 22,
+      "crowdLevel": "high",
+      "comment": "Signal congestion near Board Office slowed northbound and southbound buses by ~20 min.",
+      "reporterName": "Hamza A.",
+      "status": "open",
+      "managementNote": "Dispatch monitoring Board Office junction.",
+      "createdAt": "2026-12-24T19:21:43.029Z",
+      "updatedAt": "2026-12-24T19:27:43.029Z"
+    },
+    {
+      "id": "rep-102",
+      "routeId": "rt-uni",
+      "routeCode": "PBS R-8",
+      "routeName": "Karachi University to Saddar Express",
+      "busNumber": "PBS-809",
+      "area": "Expo Centre",
+      "type": "crowded",
+      "severity": "medium",
+      "delayMinutes": 8,
+      "crowdLevel": "high",
+      "comment": "Evening university rush — standing room only from Maskan to Expo Centre.",
+      "reporterName": "Ayesha K.",
+      "status": "open",
+      "managementNote": "Requested extra standby unit for 5 PM shift.",
+      "createdAt": "2026-12-24T18:57:43.029Z",
+      "updatedAt": "2026-12-24T18:57:43.029Z"
+    },
+    {
+      "id": "rep-103",
+      "routeId": "rt-f11",
+      "routeCode": "D-7 Coach",
+      "routeName": "Orangi to Korangi via Saddar",
+      "busNumber": "D7-18",
+      "area": "Numaish",
+      "type": "diversion",
+      "severity": "medium",
+      "delayMinutes": 15,
+      "crowdLevel": "high",
+      "comment": "Short detour around M.A. Jinnah road construction causing 15-minute wait.",
+      "reporterName": "Usman R.",
+      "status": "reviewing",
+      "managementNote": "Coordinating updated stop advisory with traffic desk.",
+      "createdAt": "2026-12-24T18:15:43.029Z",
+      "updatedAt": "2026-12-24T18:45:43.029Z"
+    },
+    {
+      "id": "rep-104",
+      "routeId": "rt-r1",
+      "routeCode": "PBS R-1",
+      "routeName": "Model Colony to Tower",
+      "busNumber": "PBS-104",
+      "area": "Karsaz",
+      "type": "crowded",
+      "severity": "low",
+      "delayMinutes": 4,
+      "crowdLevel": "moderate",
+      "comment": "Office rush near Nursery, but AC is working and seats opened up after FTC.",
+      "reporterName": "Zainab M.",
+      "status": "resolved",
+      "managementNote": "Normal headway restored.",
+      "createdAt": "2026-12-24T16:33:43.029Z",
+      "updatedAt": "2026-12-24T17:45:43.029Z"
+    }
+  ],
+  "fleet": [
+    {
+      "id": "fl-1",
+      "unitNumber": "PBS-104",
+      "routeId": "rt-r1",
+      "serviceType": "Peoples Bus",
+      "driverName": "Kamran Siddiqui",
+      "capacity": 60,
+      "currentArea": "Karsaz",
+      "status": "on_time",
+      "lastUpdated": "2026-12-24T19:33:43.029Z"
+    },
+    {
+      "id": "fl-2",
+      "unitNumber": "PBS-208",
+      "routeId": "rt-r2",
+      "serviceType": "Peoples Bus",
+      "driverName": "Faisal Mehmood",
+      "capacity": 60,
+      "currentArea": "Gulshan-e-Iqbal",
+      "status": "crowded",
+      "lastUpdated": "2026-12-24T19:21:43.029Z"
+    },
+    {
+      "id": "fl-3",
+      "unitNumber": "PBS-412",
+      "routeId": "rt-r4",
+      "serviceType": "Peoples Bus",
+      "driverName": "Nadeem Qureshi",
+      "capacity": 60,
+      "currentArea": "Nazimabad",
+      "status": "delayed",
+      "lastUpdated": "2026-12-24T19:27:43.029Z"
+    },
+    {
+      "id": "fl-4",
+      "unitNumber": "GL-019",
+      "routeId": "rt-green",
+      "serviceType": "Green Line BRT",
+      "driverName": "Tariq Javed",
+      "capacity": 110,
+      "currentArea": "North Nazimabad",
+      "status": "on_time",
+      "lastUpdated": "2026-12-24T19:39:43.029Z"
+    },
+    {
+      "id": "fl-5",
+      "unitNumber": "OL-007",
+      "routeId": "rt-orange",
+      "serviceType": "Orange Line BRT",
+      "driverName": "Salman Raza",
+      "capacity": 85,
+      "currentArea": "Orangi Town",
+      "status": "on_time",
+      "lastUpdated": "2026-12-24T19:33:43.029Z"
+    },
+    {
+      "id": "fl-6",
+      "unitNumber": "PK-011",
+      "routeId": "rt-pink",
+      "serviceType": "Pink Bus",
+      "driverName": "Saima Bibi",
+      "capacity": 55,
+      "currentArea": "PECHS / Nursery",
+      "status": "on_time",
+      "lastUpdated": "2026-12-24T19:15:43.029Z"
+    },
+    {
+      "id": "fl-7",
+      "unitNumber": "PBS-809",
+      "routeId": "rt-uni",
+      "serviceType": "Peoples Bus",
+      "driverName": "Adnan Shaikh",
+      "capacity": 60,
+      "currentArea": "Expo Centre",
+      "status": "crowded",
+      "lastUpdated": "2026-12-24T19:30:43.029Z"
+    },
+    {
+      "id": "fl-8",
+      "unitNumber": "W11-34",
+      "routeId": "rt-w11",
+      "serviceType": "Minibus / Coach",
+      "driverName": "Bilal Khan",
+      "capacity": 32,
+      "currentArea": "Saddar",
+      "status": "maintenance",
+      "lastUpdated": "2026-12-24T18:33:43.029Z"
+    }
+  ]
+}
